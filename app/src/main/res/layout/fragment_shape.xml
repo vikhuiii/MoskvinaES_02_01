@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ShapeFragment"
+    android:orientation="vertical"
+    android:background="@color/backgr"
+    >
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Выбор фигуры"
+    android:textColor="@color/white"
+    android:textSize="24sp"
+    android:gravity="center_horizontal"
+    />
+
+       <ImageView
+           android:id="@+id/ivShape"
+           android:layout_width="250dp"
+           android:layout_height="250dp"
+           android:layout_marginBottom="8dp"
+           android:src="@drawable/photosecond"
+           android:layout_gravity="center_horizontal"/>
+    <Spinner
+        android:id="@+id/spinnerShape"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"/>
+  <LinearLayout
+      android:id="@+id/layoutTriangle"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:visibility="gone"
+      android:background="@color/white">
+      <EditText
+          android:id="@+id/etSideA"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:hint="Сторона А"
+          android:inputType="numberDecimal"/>
+      <EditText
+          android:id="@+id/etSideB"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:hint="Сторона B"
+          android:inputType="numberDecimal"/>
+      <EditText
+          android:id="@+id/etSideC"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:hint="Сторона C"
+          android:inputType="numberDecimal"/>
+  </LinearLayout>
+    <LinearLayout
+        android:id="@+id/layoutCircle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:background="@color/white">
+        <EditText
+            android:id="@+id/etArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Площадь"
+            android:inputType="numberDecimal"/>
+
+    </LinearLayout>
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выполнить расчет"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/btnColor"/>
+</LinearLayout>

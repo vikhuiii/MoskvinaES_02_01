@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginFragment"
+    android:orientation="vertical"
+    android:background="@color/backgr">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Геометрический калькулятор"
+        android:textSize="24sp"
+        android:textColor="@color/white"
+        android:layout_margin="15dp"/>
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/logphoto"
+        android:layout_gravity="center_horizontal"/>
+   <EditText
+       android:id="@+id/etLogin"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:hint="Login"
+       android:inputType="text"
+       android:background="@color/white"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:layout_marginTop="16dp"
+        android:background="@color/white"/>
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Регистрация"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/btnColor"/>
+
+</LinearLayout>
